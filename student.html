@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body onload="loadStudentDashboard()">
+
+<div class="box">
+    <h2>Student Dashboard</h2>
+
+    <div id="studentInfo"></div>
+    <div id="attendancePercent"></div>
+
+    <div style="margin-top:15px">
+        <div style="background:#ddd;border-radius:5px">
+            <div style="width:85%;background:#2ecc71;color:white;padding:6px;border-radius:5px;text-align:center">
+                85% Attendance
+            </div>
+        </div>
+    </div>
+
+    <h3>Subject Attendance</h3>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Subject</th>
+                <th>Attendance</th>
+            </tr>
+        </thead>
+        <tbody id="attendanceTable"></tbody>
+    </table>
+
+    <button onclick="go('login.html')">🚪 Logout</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+
+
+

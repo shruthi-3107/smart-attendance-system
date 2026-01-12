@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body onload="loadAttendance()">
+
+<div class="box">
+    <h2>Admin Dashboard</h2>
+
+    <button onclick="go('add-student.html')">➕ Add Student</button>
+    <button onclick="go('qr-attendance.html')">📷 QR Attendance</button>
+    <button onclick="markFaceAttendance()">🙂 Face Attendance</button>
+    <button onclick="go('login.html')">🚪 Logout</button>
+
+    <hr>
+
+    <h3>Today Attendance</h3>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>ID</th>
+                <th>Class</th>
+                <th>Status</th>
+            </tr>
+        </thead>
+        <tbody id="attendanceTable"></tbody>
+    </table>
+
+    <button onclick="saveTodayAttendance()">💾 Save Today Attendance</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
